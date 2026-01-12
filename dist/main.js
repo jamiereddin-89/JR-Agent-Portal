@@ -3669,7 +3669,7 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
         ] }),
         /* @__PURE__ */ jsx23("button", { onClick: () => setAttachedFile(null), className: "text-gray-400 hover:text-white flex-shrink-0", children: /* @__PURE__ */ jsx23(XCircleIcon, { className: "w-5 h-5" }) })
       ] }) }),
-      /* @__PURE__ */ jsxs21("div", { className: "relative flex items-end gap-2 sm:justify-center sm:items-start sm:mb-60", children: [
+      /* @__PURE__ */ jsxs21("div", { className: "relative flex items-end gap-2 sm:justify-center sm:items-start sm:mb-16", children: [
         /* @__PURE__ */ jsx23(
           "input",
           {
