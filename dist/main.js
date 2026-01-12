@@ -3639,7 +3639,6 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
       ] }),
       /* @__PURE__ */ jsx23("p", { className: "text-md", children: "You are currently in Chat Mode, you can simply start chatting to the AI below, or switch to other modes above, This whole portal uses Multi Agent technology to provide you with superior AI Excellence well above the industry standard, Guaranteed to make your life easier and give you the best possible end result. At MakuluLinux we push boundaries and this Portal is just another stepping stone on that journey" }),
       /* @__PURE__ */ jsx23("p", { className: "text-md mt-4", children: "P.S:  Be sure to click on the 'Tutorial Guide' button in the top right corner, it gives you a detailed breakdown of this application and how the Agent Technology works." }),
-      /* @__PURE__ */ jsx23("p", { className: "text-md mt-4", children: "#############." }),
       /* @__PURE__ */ jsx23("p", { className: "text-md mt-4", children: "We use both Free and Paid models to Generate content depending on our audience, We would like the thank Pollinations for the generous tokens they contribute to make the free version possible." })
     ] }),
     /* @__PURE__ */ jsx23("div", { ref: chatLogRef, className: "flex-grow p-4 overflow-y-auto flex flex-col justify-end", children: /* @__PURE__ */ jsxs21("div", { className: "w-full max-w-3xl mx-auto", children: [
