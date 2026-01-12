@@ -4713,7 +4713,7 @@ var generateFileContent = async (originalPrompt, language, filePath, fileDescrip
       languageRules = `- For index.html, it must link to style.css and script.js.
 - For style.css, write clean, modern CSS.
 - For script.js, write standard JavaScript code to add interactivity. It must correctly reference element IDs and classes defined in the dependency context of index.html.
-- If you need images, generate placeholder images using the URL format: \`https://image.pollinations.ai/prompt/[URL-encoded description]?nologo=true\` (e.g., \`<img src="https://image.pollinations.ai/prompt/a%20photo%20of%20a%20product?nologo=true" />\`). Make the image descriptions relevant to the application's purpose.`;
+- If you need images, generate placeholder images using the URL format: \`https://gen.pollinations.ai/image/[URL-encoded description]?nologo=true\` (e.g., \`<img src="https://gen.pollinations.ai/image/a%20photo%20of%20a%20product?nologo=true" />\`). Make the image descriptions relevant to the application's purpose.`;
       break;
     case "python":
       languageRules = `- If you use any external packages, make sure they are listed in the description for a requirements.txt file.
@@ -4750,11 +4750,11 @@ var generateFileContent = async (originalPrompt, language, filePath, fileDescrip
     case "vue":
       languageRules = `- For '.vue' files, use the standard Single-File Component structure (<template>, <script>, <style>).
 - Use Vue 3 Composition API for <script setup>.
-- If you need images, generate placeholder images using the URL format: \`https://image.pollinations.ai/prompt/[URL-encoded description]?nologo=true\`.`;
+- If you need images, generate placeholder images using the URL format: \`https://gen.pollinations.ai/image/[URL-encoded description]?nologo=true\`.`;
       break;
     case "svelte":
       languageRules = `- For '.svelte' files, use the standard Svelte component structure (<script>, HTML, <style>).
-- If you need images, generate placeholder images using the URL format: \`https://image.pollinations.ai/prompt/[URL-encoded description]?nologo=true\`.`;
+- If you need images, generate placeholder images using the URL format: \`https://gen.pollinations.ai/image/[URL-encoded description]?nologo=true\`.`;
       break;
     case "angular":
       languageRules = `- For '.ts' files, use modern Angular syntax and TypeScript. For '.html' files, use Angular template syntax. For '.css' files, write standard CSS.`;
