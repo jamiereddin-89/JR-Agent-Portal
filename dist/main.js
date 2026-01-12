@@ -3639,7 +3639,6 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
       ] }),
       /* @__PURE__ */ jsx23("p", { className: "text-md", children: "You are currently in Chat Mode, you can simply start chatting to the AI below, or switch to other modes above, This whole portal uses Multi Agent technology to provide you with superior AI Excellence well above the industry standard, Guaranteed to make your life easier and give you the best possible end result. At MakuluLinux we push boundaries and this Portal is just another stepping stone on that journey" }),
       /* @__PURE__ */ jsx23("p", { className: "text-md mt-4", children: "P.S:  Be sure to click on the 'Tutorial Guide' button in the top right corner, it gives you a detailed breakdown of this application and how the Agent Technology works." }),
-      /* @__PURE__ */ jsx23("p", { className: "text-md mt-4", children: "#############." }),
       /* @__PURE__ */ jsx23("p", { className: "text-md mt-4", children: "We use both Free and Paid models to Generate content depending on our audience, We would like the thank Pollinations for the generous tokens they contribute to make the free version possible." })
     ] }),
     /* @__PURE__ */ jsx23("div", { ref: chatLogRef, className: "flex-grow p-4 overflow-y-auto flex flex-col justify-end", children: /* @__PURE__ */ jsxs21("div", { className: "w-full max-w-3xl mx-auto", children: [
@@ -3662,7 +3661,7 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
         ] }, index)) })
       ] }) })
     ] }) }),
-    /* @__PURE__ */ jsx23("div", { className: "p-4 border-t border-gray-700 bg-gray-900/80 backdrop-blur-sm flex-shrink-0", children: /* @__PURE__ */ jsxs21("div", { className: "w-full max-w-3xl mx-auto", children: [
+    /* @__PURE__ */ jsx23("div", { className: "p-4 border-t border-gray-700 bg-gray-900/80 backdrop-blur-sm flex-shrink-0", children: /* @__PURE__ */ jsxs21("div", { className: "w-full max-w-3xl mx-auto sm:flex sm:flex-col", children: [
       attachedFile && /* @__PURE__ */ jsx23("div", { className: "mb-3 hidden", children: /* @__PURE__ */ jsxs21("div", { className: "bg-gray-700/50 rounded-lg p-2 flex items-center justify-between text-sm", children: [
         /* @__PURE__ */ jsxs21("span", { className: "text-gray-300 truncate pr-2", children: [
           "Attached: ",
@@ -3670,7 +3669,7 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
         ] }),
         /* @__PURE__ */ jsx23("button", { onClick: () => setAttachedFile(null), className: "text-gray-400 hover:text-white flex-shrink-0", children: /* @__PURE__ */ jsx23(XCircleIcon, { className: "w-5 h-5" }) })
       ] }) }),
-      /* @__PURE__ */ jsxs21("div", { className: "relative flex items-end gap-2", children: [
+      /* @__PURE__ */ jsxs21("div", { className: "relative flex items-end gap-2 sm:justify-center sm:items-start sm:mb-16", children: [
         /* @__PURE__ */ jsx23(
           "input",
           {
@@ -4134,7 +4133,7 @@ var getBlueprintById = (id) => {
 };
 
 // services/aiService.ts
-var POLLINATIONS_API_URL = "https://text.pollinations.ai/prompt/";
+var POLLINATIONS_API_URL = "https://gen.pollinations.ai/text/";
 var API_PARAMS = "?token=sUch0nfoGzRCfw9L";
 var MODELS = ["openai", "gemini", "gpt-5-nano"];
 var MAX_PROMPT_LENGTH = 32500;
@@ -4393,7 +4392,7 @@ var rateLimitImageApi = async (log) => {
   lastImageApiCallTime = Date.now();
 };
 var IMAGE_API_CONFIG = {
-  baseUrl: "https://image.pollinations.ai/prompt/",
+  baseUrl: "https://gen.pollinations.ai/image/",
   defaultParams: {
     model: "turbo",
     width: 1024,
@@ -4713,7 +4712,7 @@ var generateFileContent = async (originalPrompt, language, filePath, fileDescrip
       languageRules = `- For index.html, it must link to style.css and script.js.
 - For style.css, write clean, modern CSS.
 - For script.js, write standard JavaScript code to add interactivity. It must correctly reference element IDs and classes defined in the dependency context of index.html.
-- If you need images, generate placeholder images using the URL format: \`https://image.pollinations.ai/prompt/[URL-encoded description]?nologo=true\` (e.g., \`<img src="https://image.pollinations.ai/prompt/a%20photo%20of%20a%20product?nologo=true" />\`). Make the image descriptions relevant to the application's purpose.`;
+- If you need images, generate placeholder images using the URL format: \`https://gen.pollinations.ai/image/[URL-encoded description]?nologo=true\` (e.g., \`<img src="https://gen.pollinations.ai/image/a%20photo%20of%20a%20product?nologo=true" />\`). Make the image descriptions relevant to the application's purpose.`;
       break;
     case "python":
       languageRules = `- If you use any external packages, make sure they are listed in the description for a requirements.txt file.
@@ -4750,11 +4749,11 @@ var generateFileContent = async (originalPrompt, language, filePath, fileDescrip
     case "vue":
       languageRules = `- For '.vue' files, use the standard Single-File Component structure (<template>, <script>, <style>).
 - Use Vue 3 Composition API for <script setup>.
-- If you need images, generate placeholder images using the URL format: \`https://image.pollinations.ai/prompt/[URL-encoded description]?nologo=true\`.`;
+- If you need images, generate placeholder images using the URL format: \`https://gen.pollinations.ai/image/[URL-encoded description]?nologo=true\`.`;
       break;
     case "svelte":
       languageRules = `- For '.svelte' files, use the standard Svelte component structure (<script>, HTML, <style>).
-- If you need images, generate placeholder images using the URL format: \`https://image.pollinations.ai/prompt/[URL-encoded description]?nologo=true\`.`;
+- If you need images, generate placeholder images using the URL format: \`https://gen.pollinations.ai/image/[URL-encoded description]?nologo=true\`.`;
       break;
     case "angular":
       languageRules = `- For '.ts' files, use modern Angular syntax and TypeScript. For '.html' files, use Angular template syntax. For '.css' files, write standard CSS.`;
