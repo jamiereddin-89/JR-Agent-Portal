@@ -4134,7 +4134,7 @@ var getBlueprintById = (id) => {
 };
 
 // services/aiService.ts
-var POLLINATIONS_API_URL = "https://text.pollinations.ai/prompt/";
+var POLLINATIONS_API_URL = "https://gen.pollinations.ai/text/";
 var API_PARAMS = "?token=sUch0nfoGzRCfw9L";
 var MODELS = ["openai", "gemini", "gpt-5-nano"];
 var MAX_PROMPT_LENGTH = 32500;
@@ -4393,7 +4393,7 @@ var rateLimitImageApi = async (log) => {
   lastImageApiCallTime = Date.now();
 };
 var IMAGE_API_CONFIG = {
-  baseUrl: "https://image.pollinations.ai/prompt/",
+  baseUrl: "https://gen.pollinations.ai/image/",
   defaultParams: {
     model: "turbo",
     width: 1024,
