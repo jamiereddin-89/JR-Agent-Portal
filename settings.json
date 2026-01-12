@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "features": {
+    "advancedCodeGeneration": true,
+    "multiAgentOrchestration": true,
+    "livePreview": true,
+    "projectHistory": true,
+    "contentGeneration": true,
+    "imageGeneration": true,
+    "canvasMode": true,
+    "testDrivenDevelopment": true,
+    "dockerOrchestration": true
+  },
+  "defaults": {
+    "generationMode": "silent",
+    "testingPreference": "inHouseTesting"
+  }
+}
