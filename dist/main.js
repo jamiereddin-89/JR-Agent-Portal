@@ -3661,7 +3661,7 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
         ] }, index)) })
       ] }) })
     ] }) }),
-    /* @__PURE__ */ jsx23("div", { className: "p-4 border-t border-gray-700 bg-gray-900/80 backdrop-blur-sm flex-shrink-0", children: /* @__PURE__ */ jsxs21("div", { className: "w-full max-w-3xl mx-auto", children: [
+    /* @__PURE__ */ jsx23("div", { className: "p-4 border-t border-gray-700 bg-gray-900/80 backdrop-blur-sm flex-shrink-0", children: /* @__PURE__ */ jsxs21("div", { className: "w-full max-w-3xl mx-auto sm:flex sm:flex-col", children: [
       attachedFile && /* @__PURE__ */ jsx23("div", { className: "mb-3 hidden", children: /* @__PURE__ */ jsxs21("div", { className: "bg-gray-700/50 rounded-lg p-2 flex items-center justify-between text-sm", children: [
         /* @__PURE__ */ jsxs21("span", { className: "text-gray-300 truncate pr-2", children: [
           "Attached: ",
@@ -3669,7 +3669,7 @@ var AudioMode = ({ chatHistory, onSendMessage, isThinking, thinkingLogs, elapsed
         ] }),
         /* @__PURE__ */ jsx23("button", { onClick: () => setAttachedFile(null), className: "text-gray-400 hover:text-white flex-shrink-0", children: /* @__PURE__ */ jsx23(XCircleIcon, { className: "w-5 h-5" }) })
       ] }) }),
-      /* @__PURE__ */ jsxs21("div", { className: "relative flex items-end gap-2", children: [
+      /* @__PURE__ */ jsxs21("div", { className: "relative flex items-end gap-2 sm:justify-center sm:items-start sm:mb-60", children: [
         /* @__PURE__ */ jsx23(
           "input",
           {
